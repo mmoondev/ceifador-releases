@@ -1,0 +1,8 @@
+{
+  "windows": {
+    "version": "3.1",
+    "url": "https://github.com/mmoondev/ceifador-releases/releases/download/3.1/arranque.exe",
+    "sha256": "b2dc06e44c4b789bf923e5570f061da1ded3742dd5782e5c1af8ab23845fa9e3",
+    "notes": ""
+  }
+}
